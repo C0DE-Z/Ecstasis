@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -76,7 +76,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "extra_footprint|142250000|128540000|3d2ab533-8594-4fc6-90b3-1d1b955329c8|00000000-0000-0000-0000-000000000000",
+          "0 ohm jump"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -126,7 +131,7 @@
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
-        "text_height": "warning",
+        "text_height": "ignore",
         "text_on_edge_cuts": "error",
         "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
@@ -146,8 +151,8 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.127,
-        "min_connection": 0.127,
+        "min_clearance": 0.2,
+        "min_connection": 0.2,
         "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
@@ -529,9 +534,25 @@
       {
         "name": "/+9V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": ""
+      },
+      {
+        "name": "/+BATT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": ""
+      },
+      {
+        "name": "/+DC_PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.4,
         "tuning_profile": ""
       }
     ],
@@ -543,7 +564,15 @@
     "netclass_patterns": [
       {
         "netclass": "/+9V",
-        "pattern": "/+9V"
+        "pattern": "+9V"
+      },
+      {
+        "netclass": "/+BATT",
+        "pattern": "/+BATT"
+      },
+      {
+        "netclass": "/+DC_PWR",
+        "pattern": "/+DC_PWR"
       }
     ]
   },
@@ -713,7 +742,7 @@
         "uuid": "00000000-0000-0000-0000-000000000001"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H4,D5-8,#PWR1-18,R1-6,R8-24,R27-28,C1,C3-14,DS1,Q5-7",
     "variants": []
   },
   "sheets": [
