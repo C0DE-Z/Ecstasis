@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "extra_footprint|142250000|128540000|3d2ab533-8594-4fc6-90b3-1d1b955329c8|00000000-0000-0000-0000-000000000000",
-          "0 ohm jump"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -581,7 +576,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "gerber/",
+      "plot": "../../../../../Downloads/ECSTATIS/",
       "pos_files": "",
       "specctra_dsn": "BIG_MUFF.dsn",
       "step": "../../../../../Downloads/BIG_MUFF.stl",

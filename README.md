@@ -1,6 +1,8 @@
 # Ecstasis Mk2
  *to stand outside oneself*
 
+![Ecstasis Mk2 pedal render](images/pedal.png)
+
 A Fuzz pedal based after the Electro-Harmonix Big Muff Pi V7 (Green Russian)
 
 Powered by 9v battery or DC input.
@@ -18,3 +20,10 @@ this is also the first pedal ive made so its kinda shit idk i tried ig
 - Lowered VIA count
 - Added silkscreen prints to show what each pot does, and for what is in and out.
 - Bunch more small tweaks to make it more easy to assembly etc etc 
+
+## Renders
+| Board in the case | Back | Renders made in blender they might not be close to the irl product 
+| --- | --- |
+| ![Pedal opened up with the board in the base](images/pedal-open.png) | ![Back of the pedal, in and out jacks](images/pedal-back.png) |
+
+![Exploded view: knobs, lid, board, base, battery and battery door](images/pedal-exploded.png)
