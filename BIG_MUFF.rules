@@ -1,0 +1,100 @@
+
+(rules PCB BIG_MUFF.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 199.8)
+    (clearance 200.0)
+    (clearance 99.9 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 200.0 (type /+9V,Default))
+    (clearance 200.0 (type /+BATT,Default))
+    (clearance 200.0 (type "/+DC_PWR,Default"))
+    (clearance 0.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (via 
+    "Via[0-1]_600:300_um-/+9V,Default" "Via[0-1]_600:300_um" /+9V,Default
+  )
+  (via 
+    "Via[0-1]_600:300_um-/+BATT,Default" "Via[0-1]_600:300_um" /+BATT,Default
+  )
+  (via 
+    "Via[0-1]_600:300_um-/+DC_PWR,Default" "Via[0-1]_600:300_um" "/+DC_PWR,Default"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    /+9V,Default "Via[0-1]_600:300_um-/+9V,Default"
+  )
+  (viaRule
+    /+BATT,Default "Via[0-1]_600:300_um-/+BATT,Default"
+  )
+  (viaRule
+    "/+DC_PWR,Default" "Via[0-1]_600:300_um-/+DC_PWR,Default"
+  )
+  (class default
+    GND /OUTPUT "Net-(F1-Pad1)" "Net-(Q7-C)" "Net-(D5-A)" "Net-(Q5-C)" "Net-(Q6-E)" "Net-(C11-Pad1)"
+    "Net-(Q4-B)" "Net-(Q4-C)" "Net-(C8-Pad2)" "Net-(C1-Pad1)" "Net-(C5-Pad2)" "Net-(D7-A)" "Net-(Q6-C)" "Net-(Q7-B)"
+    "Net-(C12-Pad1)" "Net-(C13-Pad2)" "/FX_OUT" "Net-(C4-Pad2)" "Net-(Q5-E)" "Net-(D7-K)" /CATHODE "Net-(D2-A)"
+    "Net-(Q7-E)" "Net-(Q4-E)" "Net-(D5-K)" /INPUT "Net-(R26-Pad3)" "/FX_IN" "Net-(C5-Pad1)" "Net-(SW6A-B1)"
+    "unconnected-(SW6C-B3-Pad9)" "Net-(R19-Pad2)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 199.8)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class /+9V,Default
+    +9V
+    (clearance_class /+9V,Default)
+    (via_rule /+9V,Default)
+    (rule
+      (width 400.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class /+BATT,Default
+    /+BATT
+    (clearance_class /+BATT,Default)
+    (via_rule /+BATT,Default)
+    (rule
+      (width 400.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "/+DC_PWR,Default"
+    "/+DC_PWR"
+    (clearance_class "/+DC_PWR,Default")
+    (via_rule "/+DC_PWR,Default")
+    (rule
+      (width 400.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)
